@@ -1,1 +1,1 @@
-Prix du produit = 100 DT
+Prix du produit = 120 DT
